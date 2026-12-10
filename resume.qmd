@@ -1,89 +1,71 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Dallin Bishopp"
+subtitle: "BYU-Idaho, Class of 2026 | International Economics and Data Science"
+toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/dallin-bishopp) | [HavenReach](https://havenreach.net) | Rexburg, Idaho
 
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Looking for a first full-time role in account management, sales, analytics, or international development, starting May 2027. Fluent in Spanish.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**Brigham Young University - Idaho**, Rexburg, ID\
+B.S., International Economics (Interdisciplinary Studies, focus on economics and data science) | Jan 2025 - Dec 2026 | GPA 3.7
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Selected I-Talk speaker, Spring 2026: used data analysis to show 50+ students why BYU-I grads are built for a changing job market
+- Student Leadership officer (Society Outreach Team Lead), IDS Society Vice President, Marketing Society PR and Guest Coordinator
+- Stage managed the BYU-Idaho Fashion Show four times, coordinating 100+ designers and models
+- DC Expedition: met with the Council of Economic Advisers, Numinar, and Interlink Capital Strategies
 
-- Sizar
+## Experience
 
-`1667 - death`
-__Trinity College, Cambridge__
+**Student Executive Assistant**, BYU-Idaho Executive Office | Rexburg, ID | May 2026 - Present
 
-- Fellow
+- Built a mission statement tracking tool in Excel that the office adopted, and presented it to President Meredith
+- Helped plan the university's 25th anniversary: merged scattered VIP lists and itineraries into one plan and built seating charts for returning leaders and alumni
+- Research developments in higher education and present findings to the President's executive group
+- Manage executive calendars and coordinate meetings, briefings, and visitor logistics
 
+**Co-Founder, Communications and Outreach Lead**, HavenReach | Remote | Mar 2026 - Present
 
+- Steering a 12-month roadmap for a service expedition to Dominica's Kalinago Territory, launching Q1 2027
+- Developed HavenReach's online presence and messaging for the "Run for Dominica" 5K series
+- Run communications across soccer programs, campground infrastructure, and community first-aid training
 
-## Awards
+**Campus Representative, AWS Global University Program**, NEXT GEN TEAM | Rexburg, ID | Aug 2026 - Nov 2026
 
-`2012`
-President, *Royal Society*, London, UK
+- Ran peer outreach, campus presentations, and tabling toward a 250-signup target for AWS Builder Center
+- Produced sponsored social content under FTC disclosure rules and reported weekly on performance
 
-Associate, *French Academy of Science*, Paris, France
+**Marketing Coordinator (Intern)**, Ping Assistant | Lehi, UT | May 2026 - Jun 2026
 
+- Coordinated co-branded client dinners with partner firm Nimbl in Charlotte, NC, from venue selection to run of show
+- Recorded content in Riverside and designed finished marketing assets in Figma
 
+**Business Development (Intern)**, The Graze Café | Rexburg, ID | Jan 2026 - Apr 2026
 
-## Publications
+- Analyzed POS data and customer trends to pick 2 new high-margin menu items that improved profitability
+- Ran A/B tests on marketing and menu offerings during the opening of a second location in Rigby, ID
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+**Remote Sales Technician**, The Sales Factory | Rexburg, ID | Apr 2025 - Sep 2025
 
-### Journals
+- Analyzed purchasing trends in CRM tools, improving lead conversion by 20%
+- Built a follow-up process for 50+ weekly prospects that cut response time by 30%
+- Closed 4 new B2B fiber accounts through cold-call outreach
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+**Full-Time Volunteer Missionary**, The Church of Jesus Christ of Latter-day Saints | Puerto Rico and St. Croix | Dec 2022 - Dec 2024
 
-`1669`
-Lectiones opticæ.
+- Led a district of 8 to 12 missionaries and trained peers on goal setting and public speaking
+- Organized 15+ community service projects, including English classes and food drives
+- Became fluent in Spanish through daily immersion
 
-etc. etc. etc.
+**Retail Associate**, The UPS Store | Redmond, WA | May 2022 - Dec 2022
 
-### Patents
+- Handled international and domestic shipping, including customs documentation, during peak seasons
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+## Skills
 
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- **Data and analytics:** Excel, SQL, Python, R, Tableau
+- **Business:** CRM platforms, B2B sales, event logistics, executive support
+- **Languages:** English, Spanish (fluent)
